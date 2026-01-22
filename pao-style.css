@@ -1,0 +1,261 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: Arial, sans-serif;
+}
+ 
+body {
+   line-height: 1.6;
+}
+ 
+header {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 15px 20px;
+   background: #0b5ed7;
+   color: white;
+   position: sticky;
+   top: 0;
+}
+ 
+.logo {
+   font-size: 24px;
+   font-weight: bold;
+}
+ 
+nav a {
+   color: white;
+   margin-left: 15px;
+   text-decoration: none;
+}
+ 
+.menu-toggle {
+   display: none;
+   font-size: 24px;
+   cursor: pointer;
+}
+ 
+.hero {
+   padding: 80px 20px;
+   text-align: center;
+   background: linear-gradient(to right, #0b5ed7, #084298);
+   color: white;
+}
+ 
+.hero h1 {
+   font-size: 48px;
+}
+ 
+.buttons {
+   margin-top: 20px;
+}
+ 
+.btn {
+   padding: 10px 20px;
+   background: white;
+   color: #0b5ed7;
+   text-decoration: none;
+   margin: 5px;
+   border-radius: 5px;
+}
+ 
+.btn.secondary {
+   background: transparent;
+   border: 1px solid white;
+   color: white;
+}
+ 
+section {
+   padding: 60px 20px;
+   max-width: 900px;
+   margin: auto;
+}
+ 
+.gray {
+   background: #f4f4f4;
+}
+ 
+.grid {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+   gap: 15px;
+}
+ 
+.card {
+   background: white;
+   padding: 20px;
+   text-align: center;
+   border-radius: 6px;
+   box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+   transition: transfomr 0.3s ease, box-shadow 0.3s ease; /* animation fluide*/
+}
+.card:hover{
+   transform: translateY(-8px) sclae(1.04);
+   box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+   font-weight: bold;
+}
+
+/* Pour le defilement avec le clavier */
+.card:focus-visible{
+   transform: translateY(-8px) sclae(1.04);
+   box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+   font-weight: bold;
+}
+ 
+form {
+   max-width: 500px;
+   margin: auto;
+}
+ 
+input, textarea, button {
+   width: 100%;
+   padding: 10px;
+   margin: 10px 0;
+   border-radius: 7px;
+   border: none;
+}
+ 
+button {
+   background: #0b5ed7;
+   color: white;
+   border: none;
+   cursor: pointer;
+}
+
+button:hover{
+   background-color: #0b5ed7;
+   font-weight: bold;
+   font-size: 20px;
+}
+
+input:hover{
+   border-color: red;
+
+}
+
+ 
+footer {
+   text-align: center;
+   padding: 20px;
+   background: #0b5ed7;
+   color: white;
+}
+ 
+/* Responsive mobile*/
+@media (max-width: 768px) {
+   nav {
+       display: none; /* caché par défaut */
+       flex-direction: column; /*liens en colonne */
+       background: #0b5ed7;
+       position: absolute;
+       top: 60px; /*juste sous le header */
+       right: 0;
+       width: 100%;
+       z-index: 1000;
+       animation: slideDown 0.3s aese-in-out;
+   }
+ 
+   nav a {
+       padding: 10px;
+       border-top: 1px solid rgba(255,255,255,0.3);
+       text-align: center;
+   }
+ 
+   .menu-toggle {
+       display: block; /* afficher seulement sur mobile */
+   }
+}
+
+/*Menu Mobile actif */
+nav.active{
+   display: flex;
+}
+
+/* Animation du menu */
+@keyframes slideDown {
+   form {
+      opacity: 0;
+      transform: translateY(-10px);
+   }
+   to {
+      opacity: 1;
+      transform: translateY(0);
+   }
+}
+
+.logo img{
+   height: 45px;
+   width: auto;
+   display: block;
+   background-color: rgba(255,255,255,0.98);
+}
+
+
+/* adaptation Mobile */
+@media (max-width : 768px){
+   .logo img{
+      height: 38px;
+   }
+}
+
+html{
+   scroll-behavior: smooth;
+}
+
+.contact-info{
+   display:grid;
+   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+   gap: 15px;
+   max-width: 900px;
+   margin: 30px auto;
+}
+
+.contact-item{
+   background-color: white;
+   padding: 15px;
+   border-radius: 8px;
+   display: flex;
+   align-items: center;
+   gap: 12px;
+   box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+   font-size: 15px;
+}
+
+.contact-item i{
+   font-size: 20px;
+   color:#0b5ed7;
+   min-width: 24px;
+}
+
+/* Mobile optimisation */
+@media (max-width: 768px){
+   .contact-item{
+      justify-content: center;
+      text-align: center;
+   }
+}
+
+/* Gestion de lien contact */
+.contact-item a:link{
+   color:black;
+   text-decoration: none;
+}
+.contact-item a:hover{
+   color:blue;
+   text-decoration: underline;
+   font-weight: bold;
+}
+.contact-item a:visited{
+   color: yellowgreen;
+   text-decoration: none;
+}
+.contact-item a:active{
+   color: green;
+   text-decoration: none;
+}
+
+.form-title{
+   padding-top: 30px;
+}

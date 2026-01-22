@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>PAO | Programme d’Appui aux Organismes</title>
+   <link rel="stylesheet" href="pao-style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+ 
+<header>
+   <div class="logo logo-transparent">PAO
+      <img src="logo/pao-photo1.PNG" alt="logo PAO-Ministère de l'Emploi et Travail"/>
+   </div>
+      <nav id="nav">
+         <a href="#home">Accueil</a>
+         <a href="#about">À propos</a>
+         <a href="#missions">Missions</a>
+         <a href="#services">Actions</a>
+         <a href="#contact">Contact</a>
+   </nav>
+   <div class="menu-toggle" id="menuToggle" aria-label="Menu">☰</div>
+</header>
+
+<section class="hero" id="home">
+   <h1>PAO</h1>
+   <h2>Programme d’Appui aux Organismes</h2>
+
+   <p>
+       Le PAO est un programme national dédié au renforcement des capacités, à la création d'emplois et à l'appui stratégique aux initiatives publiques et privées pour la promotion de l'emploi, la mobilisation des ressources et de la réduction durable de la pauvre†é en République Démocratique du Congo.
+   </p>
+   <div class="buttons">
+       <a href="#missions" class="btn">Nos missions</a>
+       <a href="#contact" class="btn secondary">Contact</a>
+   </div>
+</section>
+ 
+<section id="about">
+   <h2>À propos du PAO</h2>
+   <p>
+       Le PAO est un programme national visant à soutenir les organismes publics et privés
+       dans la promotion de l’emploi, le développement économique et la réduction durable de la pauvreté.
+   </p>
+</section>
+ 
+<section id="missions" class="gray">
+   <h2>Missions principales</h2>
+   <div class="grid">
+       <div class="card">Promotion de l’emploi</div>
+       <div class="card">Appui institutionnel</div>
+       <div class="card">Mobilisation des ressources</div>
+       <div class="card">Réduction de la pauvreté</div>
+   </div>
+</section>
+ 
+<section id="services">
+   <h2>Actions & Services</h2>
+   <ul>
+       <li>Accompagnement des projets publics et privés</li>
+       <li>Appui technique et financier</li>
+       <li>Renforcement des capacités</li>
+       <li>Partenariats stratégiques</li>
+   </ul>
+</section>
+ 
+<section id="contact" class="gray">
+   <h2>Contact</h2>
+   <!--- Infos contacts-->
+   <div class="contact-info"></div>
+      <div class="contact-item">
+         <i class="fas fa-phone"></i>
+         <span><a href="tel:+24300000000">+243 000 000 000</a></span>
+      </div>
+      <div class="contact-item">
+         <i class="fas fa-envelope"></i>
+         <span><a href="mailto:contact@pao.cd">contact@pao.cd</a></span>
+      </div>
+      <div class="contact-item">
+         <i class="fab fa-whatsapp"></i>
+         <span><a href="#">Whatsapp PAO</a></span>
+      </div>
+      <div class="contact-item">
+         <i class="fab fa-facebook-f"></i>
+         <span><a href="#">Suivez-nous sur Facebook PAO</a></span>
+      </div>
+      <div class="contact-item">
+         <i class="fab fa-x-twitter"></i>
+         <span><a href="#">X (Twitter)</a></span>
+      </div>
+      <div class="contact-item">
+         <i class="fab fa-linkedin-in"></i>
+         <span><a href="#">LinkedIn</a></span>
+      </div>
+   </div>
+
+   <form onsubmit="return submitForm()">
+      <p class="form-title">Envoyez-nous votre message direct dans le formulaire ci-dessous :</p>
+       <input type="text" placeholder="ex : Dieudonne Lungu" required>
+       <input type="email" placeholder="ex.: exemple@mail.com" required>
+       <textarea placeholder="Ecrivez votre message ici ..." required></textarea>
+       <button type="submit">Envoyer</button>
+   </form>
+</section>
+ 
+<footer>
+   <p>© <span id="year">2026</span> PAO – Programme d’Appui aux Organismes</p>
+   <address>
+      <p>3600, Boulevard du 30 juin, 4e niveau, Immeuble du gouvernement,</p>
+      <p>Gombe, Ville province de Kinshasa, RDC.</p>
+   </address>
+</footer>
+ 
+<script src="pao-script.js"></script>
+</body>
+</html>
