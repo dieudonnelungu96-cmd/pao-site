@@ -1,29 +1,57 @@
-
+//DOM loaded
 document.addEventListener("DOMContentLoaded", function () {
 
-    // On récupère le bouton menu
+   // menu button retrieval
     const menuToggle = document.getElementById("menuToggle");
 
-    // On récupère le menu
+    //Menu nav recuperation
     const nav = document.getElementById("nav");
 
-    // Sécurité personnelle: vérifier leur existence
+    //Self safety: check their existence
     if (!menuToggle || !nav) {
         console.error("menuToggle ou nav introuvable");
         return;
     }
 
-    // Quand on clique sur le bouton
+    // When clicking on the button
     menuToggle.addEventListener("click", function () {
 
-        // On ajoute / enlève la classe "active"
+        //Add/remove "active" class
         nav.classList.toggle("active");
     });
 
-    // Fermer le menu après clic sur un lien (mobile)
+     //Close menu after clicking a link (mobile)
     nav.querySelectorAll("a").forEach(link => {
         link.addEventListener("click", () => {
             nav.classList.remove("active");
         });
     });
 });
+
+// Dark mode toggle function and event listener
+document.addEventListener("DOMContentLoaded", function () {
+    const switchBtn = document.getElementById("darkModeToggle");
+    if (!switchBtn) return;
+
+    const savedTheme = localStorage.getItem("theme");
+    const systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+
+
+    // Check if the toggle exists
+    if  (savedTheme == "dark" || !savedTheme && systemDark){
+        document.body.classList.add("dark");
+        switchBtn.checked = true;
+    }
+    
+    // Add click event listener
+    switchBtn.addEventListener("change", function () {
+        if (this.checked) {
+            document.body.classList.add("dark");
+            localStorage.setItem("theme", "dark");
+        } else {
+            document.body.classList.remove("dark");
+            localStorage.setItem("theme", "light");
+        }
+    });
+});
+

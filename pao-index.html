@@ -11,7 +11,7 @@
  
 <header>
    <div class="logo logo-transparent">PAO
-      <img src="logo/pao-photo1.PNG" alt="logo PAO-Ministère de l'Emploi et Travail"/>
+      <a href="#home"><img src="icones/pao-logo-transparent.PNG" alt="logo PAO-Ministère de l'Emploi et Travail"/></a>
    </div>
       <nav id="nav">
          <a href="#home">Accueil</a>
@@ -20,7 +20,15 @@
          <a href="#services">Actions</a>
          <a href="#contact">Contact</a>
    </nav>
-   <div class="menu-toggle" id="menuToggle" aria-label="Menu">☰</div>
+   <div class="header-controls">
+      <div class="menu-toggle" id="menuToggle" aria-label="Menu">☰</div>
+      <div class="dark-mode-toggle">
+         <input type="checkbox" id="darkModeToggle" aria-label="active-dark-mode-toggle">
+         <label for="darkModeToggle">
+            <span class="slider">mode</span>
+         </label>
+      </div>
+   </div>
 </header>
 
 <section class="hero" id="home">
@@ -67,7 +75,7 @@
 <section id="contact" class="gray">
    <h2>Contact</h2>
    <!--- Infos contacts-->
-   <div class="contact-info"></div>
+   <div class="contact-info">
       <div class="contact-item">
          <i class="fas fa-phone"></i>
          <span><a href="tel:+24300000000">+243 000 000 000</a></span>
