@@ -43,6 +43,11 @@ nav a {
    background: linear-gradient(to right, #0b5ed7, #084298);
    color: white;
 }
+
+.hero p{
+   text-align: justify;
+   padding-top: 5px;
+}
  
 .hero h1 {
    font-size: 48px;
@@ -89,7 +94,7 @@ section {
    text-align: center;
    border-radius: 6px;
    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-   transition: transfomr 0.3s ease, box-shadow 0.3s ease; /* animation fluide*/
+   transition: transform 0.3s ease, box-shadow 0.3s ease; /* animation fluide*/
 }
 .card:hover{
    transform: translateY(-8px) sclae(1.04);
