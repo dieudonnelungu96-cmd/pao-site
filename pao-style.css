@@ -244,20 +244,21 @@ html{
 
 /* contact item link styles */
 .contact-item a:link{
-   color:black;
+   color:#0b5ed7;
    text-decoration: none;
 }
 .contact-item a:hover{
    color:#0b5ed7;
    text-decoration: underline;
    font-weight: bold;
+   cursor: pointer;
 }
 .contact-item a:visited{
-   color: yellowgreen;
+   color: darkslateblue;
    text-decoration: none;
 }
 .contact-item a:active{
-   color: green;
+   color: darkgrey;
    text-decoration: none;
 }
 
@@ -322,20 +323,20 @@ html{
 }
 
 /* Global dark mode styles on body */
-   body.dark{
+body.dark{
       background-color: #121212;
       color: #ffffff;
-   }
-   body.dark header,
-   body.dark footer,
-   body.dark section {
+}
+body.dark header,
+body.dark footer,
+body.dark section {
       background-color: #1c1c1c;
-   }
+}
 
-   body.dark .card{
+body.dark .card{
       background-color: #242424;
       color: #ffffff;
-   }
+}
 
    /* Inputs dark mode avoided */
    input, textarea{
@@ -381,24 +382,32 @@ html{
       }
    }
 
-      /* Dark mode for .hero, #contact-info */
-   body.dark-mode-toggle #home {
-      background-color: rg #0f172a;
-      color: #ffffff
+   /* continue... */
+   #about p{
+      text-align: justify;
+      padding-top: 20px;
    }
-   
-   body.dark-mode-toggle #home h1,
-   body.dark-mode-toggle #home p{
-      background-color: #0f172a;
-      color: #ffffff
+   #about h3{
+      padding-top: 10px;
+   }
+   #about h4{
+      padding-top: 10px;
    }
 
-   body.dark-mode-toggle #contact{
-      background-color: #0f172a;
-      color: #e5e7eb;
-   }
-   body.dark-mode-toggle #contact .contact-info h3,
-   body.dark-mode-toggle #contact .contact-info p,
-   body.dark-mode-toggle #contact .contact-info a{
-      color: #e5e7eb;
-   }
+.min-emploi-link:link{
+   text-decoration: none;
+   color:#0b5ed7;
+}
+.min-emploi-link:hover{
+   color:#0b5ed7;
+   text-decoration: underline;
+   cursor: pointer;
+   font-weight: bold;
+}
+.min-emploi-link:active{
+   color:darkgrey;
+   text-decoration: underline;
+}
+.min-emploi-link:visited{
+   color: darkslateblue;
+}
